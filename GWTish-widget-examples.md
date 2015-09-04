@@ -1,7 +1,9 @@
 As part of making the MeshExplorer game I am also making a set of class's for the creation of fully 3d interfaces.
 The API of the classes will be (vaguely) based on GWT, with Widgets reflecting similar functions.
 
-For example;
+A Widget is a interface element, all widgets are ModelInstances and all widgets can be composed in other widgets designed for composition. 
+
+Examples of the Label,HorizontalPanel and VerticalPanel widgets are below;
 
 ##Label
 
@@ -45,4 +47,54 @@ Additionally, text regeneration redraws the whole bitmap image internally. In fu
 ## Horizontal and Vertical Panels
 public HorizontalPanel()
 
+![horizontalandverticalpanelexamples](https://cloud.githubusercontent.com/assets/5695185/9686630/2a07390e-5325-11e5-8974-eb44505dd359.png)
 
+The Horizontal and Vertical panel classes are a easy way to compose Widgets together.
+
+                HorizontalPanel hpExample = new HorizontalPanel();
+		Label one   = new Label("|one|");
+		Label two   = new Label("|2|");
+		Image three = new Image(Gdx.files.internal("data/normalmaptests/bricks_handpainted_col.png")); 
+		Label four  = new Label("|four|");
+				
+		hpExample.add(one,two,three,four);
+
+
+The above example is how you would place 3 labels and a image in a horizontal line. (An Image is another Widget class, not covered here yet, but is very simple to construct as you can see above). This example is the top row in the image.
+
+Once a widget is added to a Horizontal or Vertical Panel with "add" it is attached, meaning it will move and rotate as if pinned to the panel if the panel moves or rotates.
+If a widget inside the panel changes size (such as a label getting more text added to it), all other widgets are automatically repositioned to make room for it.
+In this manor it behaves much like a GWT HorizontalPanel.
+
+As all panels are themselves widgets, they can be placed into other panels, allowing composite widgets to be made easily. (see second example in the image above).
+
+                VerticalPanel vpExample  = new VerticalPanel();
+		Label one   = new Label("(1)");
+		Label two   = new Label("(2)");
+		
+		HorizontalPanel threeSubPanel = new HorizontalPanel();
+		Label sub1   = new Label("|3a|");
+		Label sub2   = new Label("|3b|");		
+		Label sub3   = new Label("|3c|");				
+		threeSubPanel.add(sub1,sub2,sub3); //put 3 labels in a horizontal panel widget
+		
+		Label four  = new Label("(4)");
+		
+		vpExample.add(one,two,threeSubPanel,four); //add all 4 widgets we made above to the vertical panel
+
+		vpExample.setCellHorizontalAlignment(one,   HorizontalAlignment.Left); //set the alignment of the first two widgets
+		vpExample.setCellHorizontalAlignment(two, HorizontalAlignment.Right);
+
+
+
+The above example places 2 labels, a horizontal panel, and another label into a vertical panel.
+The horizontal panel itself contains 3 labels.
+
+As you can see the result is the structure you would expect, with the size of both vertical and horizontal panels being enough to just cover the size of their contents.
+
+Additionally the "setCellHorizontalAlignment" allows us to set the alignment of any widget in a panel.
+
+NOTES:
+- You will see the panels outline overlaps with the widgets a bit. This, again, is due to lack of padding. But also due to the fact the widgets are raised up a bit above the panel. This is due to render-order issues that are being worked on. (Widgets placed exactly overlapping will confuse the render system as to what background should appear)
+
+- the panels have shader control for their background and border styles. (Not covered yet here, but controlled much like the text style)
