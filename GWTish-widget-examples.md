@@ -1,0 +1,2 @@
+As part of making the MeshExplorer game I am also making a set of class's for the creation of fully 3d interfaces.
+The API of the classes will be (vaguely) based on GWT, with Widgets reflecting similar functions.
