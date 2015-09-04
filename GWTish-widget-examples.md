@@ -27,7 +27,7 @@ Labels auto-size to fit the text you give them, and text can be changed at any t
 
         exampleLabel.setText("new text");
 
-Text is rendered and controlled using Valves DistanceField shader technique. This lets it look good very close without needing ultra-large resolutions.
+Text is rendered and controlled using [Valves Distance Field Shader](http://www.valvesoftware.com/publications/2007/SIGGRAPH2007_AlphaTestedMagnification.pdf) technique. This lets it look good very close without needing ultra-large resolutions.
 The shader also allows various effects such as outline,shadow and glow.
 These can be set via a style setting;
 
