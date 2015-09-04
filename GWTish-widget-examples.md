@@ -33,7 +33,11 @@ These can be set via a style setting;
 
 This style object is merely providing handy shortcuts to change the shader attributes, which can still be set manually if you want.
 
+NOTES:
 
+Like all GWTish widgets, things are still subject to change, and the code is VERY messy.
+In particular with the label, padding has to be supported still. Note in the images the label is cropped right to the edge of the text - making glows and outlines look odd. Padding will let the text not rest exactly on the edge, thus allowing room for effects.
+Additionally, text regeneration redraws the whole bitmap image internally. In future it should be optimized to only alter text that has changed. This will allow "live typing" style effects to be done with less overhead.
 
 
 
