@@ -5,9 +5,11 @@ For example;
 
 **Label**
 
-public Label (String contents)</br>
-public Label (String contents,float MaxWidth)</br>
-</br>
+public Label (String contents)
+
+public Label (String contents,float MaxWidth)
+
+
 ![labelexamples](https://cloud.githubusercontent.com/assets/5695185/9686631/2a11bf50-5325-11e5-8890-f7e9d0835f2d.png)
 
 The Label class lets you quickly display text in 3D space. Like all GWTish Widgets, it extends a ModelInstance so its easy to create and place on your scene in just a few lines;
