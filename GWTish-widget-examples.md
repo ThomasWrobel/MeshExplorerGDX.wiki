@@ -2,5 +2,21 @@ As part of making the MeshExplorer game I am also making a set of class's for th
 The API of the classes will be (vaguely) based on GWT, with Widgets reflecting similar functions.
 
 For example;
+
+**Label**
+public Label (String contents)
+public Label (String contents,float MaxWidth)
+
 ![labelexamples](https://cloud.githubusercontent.com/assets/5695185/9686631/2a11bf50-5325-11e5-8890-f7e9d0835f2d.png)
+
+The Label class lets you quickly display text in 3D space. Like all GWTish Widgets, it extends a ModelInstance so its easy to create and place on your scene in just a few lines;
+
+	Label exampleLabel = new Label("I'm a label!");
+	exampleLabel.setToPosition(new Vector3(1000f,0f,0f));
+        //(then just adds it to the list of renderables to be rendered each frame. 
+        //ModelManagment is a class that  does this)
+	ModelManagment.addmodel(exampleLabel);
+
+
+
 
