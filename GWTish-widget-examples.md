@@ -42,4 +42,4 @@ In particular with the label, padding has to be supported still. Note in the ima
 Additionally, text regeneration redraws the whole bitmap image internally. In future it should be optimized to only alter text that has changed. This will allow "live typing" style effects to be done with less overhead.
 
 
-
+## Horizontal and Vertical Panels
