@@ -31,7 +31,9 @@ These can be set via a style setting;
 		exampleLabel.getStyle().setTextGlowColor(brightGreen);
 		exampleLabel.getStyle().setTextGlowSize(1.2f);
 
-This style object provides handy shortcuts to the shaders attributes.
+This style object is merely providing handy shortcuts to change the shader attributes, which can still be set manually if you want.
+
+
 
 
 
