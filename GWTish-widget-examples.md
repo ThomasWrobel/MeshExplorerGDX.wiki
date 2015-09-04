@@ -14,12 +14,23 @@ The Label class lets you quickly display text in 3D space. Like all GWTish Widge
 	Label exampleLabel = new Label("I'm a label!");
 	exampleLabel.setToPosition(new Vector3(1000f,0f,0f));
 
-        //(then just adds it to the list of renderables to be rendered each frame. 
+        //(then just add it to the list of renderables to be rendered each frame. 
         //ModelManagment is a class that  does this)
 	ModelManagment.addmodel(exampleLabel);
 
+Labels auto-size to fit the text you give them, and text can be changed at any time. 
 
+        exampleLabel.setText("new text");
 
+Text is rendered and controlled using Valves DistanceField shader technique. This lets it look good very close without needing ultra-large resolutions.
+The shader also allows various effects such as outline,shadow and glow.
+These can be set via a style setting;
+
+		exampleLabel.getStyle().setColor(brightGreen);
+		exampleLabel.getStyle().setTextGlowColor(brightGreen);
+		exampleLabel.getStyle().setTextGlowSize(1.2f);
+
+This style object provides handy shortcuts to the shaders attributes.
 
 
 
