@@ -3,7 +3,7 @@ The API of the classes will be (vaguely) based on GWT, with Widgets reflecting s
 
 For example;
 
-**Label**
+##Label
 
 public Label (String contents)
 
@@ -43,3 +43,6 @@ Additionally, text regeneration redraws the whole bitmap image internally. In fu
 
 
 ## Horizontal and Vertical Panels
+public HorizontalPanel()
+
+
