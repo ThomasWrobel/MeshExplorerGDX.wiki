@@ -13,9 +13,12 @@ The Label class lets you quickly display text in 3D space. Like all GWTish Widge
 
 	Label exampleLabel = new Label("I'm a label!");
 	exampleLabel.setToPosition(new Vector3(1000f,0f,0f));
+
         //(then just adds it to the list of renderables to be rendered each frame. 
         //ModelManagment is a class that  does this)
 	ModelManagment.addmodel(exampleLabel);
+
+
 
 
 
