@@ -1,9 +1,9 @@
-As part of making the MeshExplorer game I am also making a set of class's for the creation of fully 3d interfaces.
-The API of the classes will be (vaguely) based on GWT, with Widgets reflecting similar functions.
+As part of making the MeshExplorer game,I am also making a set of classes for the creation of fully 3d interfaces.
+The API of the classes will be (vaguely) based on GWT, with "Widgets" reflecting similar functions.
 
-A Widget is a interface element, all widgets are ModelInstances and all widgets can be composed in other widgets designed for composition. 
+A Widget is a interface element, all widgets are ModelInstances and all widgets can be composed in other widgets designed for composition.  Each widget is a 2d plane, with each one being able to be positioned individually in 3d space. 
 
-Examples of the Label,HorizontalPanel and VerticalPanel widgets are below;
+Examples of the Label, HorizontalPanel and VerticalPanel widgets are below:
 
 ##Label
 
