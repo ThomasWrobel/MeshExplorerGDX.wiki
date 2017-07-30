@@ -98,3 +98,9 @@ NOTES:
 - In the image, You will see the panel's outline overlaps with the widgets a bit. This is partly due to a lack of padding, but also due to the fact the widgets are raised up a bit above the panel. This is due to render-order issues that are being worked on. (Widgets placed exactly overlapping will confuse the render system as to what background should appear)
 
 - the panels have shader control for their background and border styles. (Not covered yet here, but controlled much like the text style)
+
+**Notes (July 2017):**
+
+**This project has been split of into a separate one called GWTish.**
+**Its been vastly updated with fixs and functionality, so the doc above is a bit outdated. 
+Of particular note is a zindex style ordering allowing widgets to be close together, more text style options, and even css-like animations **
